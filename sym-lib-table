@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "RDRD") (type "KiCad") (uri "${RDRD_LIB}/symbols/RDRD.kicad_sym") (options "") (descr ""))
+)
